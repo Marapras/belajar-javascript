@@ -1,7 +1,15 @@
-//for  loop array
-const namaGuru = ["Dea", "Fikri", "Retno", "Bunga"]
-for (let i = 0; i < namaGuru.length; i++){
-    console.log(namaGuru[i])
+// while-do
+let i = 10
+while (i < 10){
+    i++
+    console.log("Madya Prasetyo")
 }
 
-// karena panjang array namaGuru = 4, maka loopingnya dibaca: i = 0, 0 < 4 bernilai true maka tulis namaGuru[0], lalu 0 + 1 = 1, maka i = 1 jadi looping terus berlanjut sampai i = 4, karena 4 < 4 bernilai false maka looping berhenti
+// do-while
+let j = 10
+do {
+    console.log("Ganteng")
+    j++
+} while(j < 10)
+
+// while-do mengecek kondisi dulu, baru melakukan perintah print. sedangkan do-while melakukan perintah print dulu baru ngecek kondisi. perbedaannya, kalo dari awal kondisinya bernilai false untuk while-do tidak akan menulis apa apa,  sedangkan untuk do-while akan menulis 1 perintah
