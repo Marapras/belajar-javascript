@@ -1,15 +1,28 @@
-// while-do
-let i = 10
-while (i < 10){
-    i++
-    console.log("Madya Prasetyo")
+// latihan
+// 1. 
+let saldoAwal = Number(prompt ("masukkan saldo awal anda :"))
+let saldoTambahan = Number(prompt ("masukkan saldo tambahan anda :"))
+let hutang = Number(prompt ("masukkan hutang tambahan anda :"))
+let saldoAkhir = saldoAwal + saldoTambahan - hutang
+alert (`saldo akhir anda sebesar Rp. ${saldoAkhir}`)
+
+// 2.
+let hari = new Date().getDay()
+switch (hari){
+    case 1: hari = "senin"
+    break
+    case 2: hari = "selasa"
+    break
+    case 3: hari = "rabu"
+    break
+    case 4: hari = "kamis"
+    break
+    case 5: hari = "jumat"
+    break
+    case 6: hari = "sabtu"
+    break
+    case 7: hari = "minggu"
+    break
+    default : console.log("coba lagi")
 }
-
-// do-while
-let j = 10
-do {
-    console.log("Ganteng")
-    j++
-} while(j < 10)
-
-// while-do mengecek kondisi dulu, baru melakukan perintah print. sedangkan do-while melakukan perintah print dulu baru ngecek kondisi. perbedaannya, kalo dari awal kondisinya bernilai false untuk while-do tidak akan menulis apa apa,  sedangkan untuk do-while akan menulis 1 perintah
+console.log(hari)
