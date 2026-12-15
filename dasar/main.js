@@ -6,6 +6,12 @@ let pacar = null
 
 beratBadan = 80
 
+if (pacar == null){
+    pacar = "tidak punya"
+} else{
+    pacar = "sudah punya"
+}
+
 alert (
-    `nama saya ${nama}, usia saya ${usia}, tinggi badan saya ${tinggiBadan} cm, berat badan saya ${beratBadan} kg, dan pacar saya ${pacar}` 
+    `nama saya ${nama}, usia saya ${usia}, tinggi badan saya ${tinggiBadan} cm, berat badan saya ${beratBadan} kg, dan saya ${pacar} pacar` 
 )
