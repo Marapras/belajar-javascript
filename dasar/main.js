@@ -1,11 +1,6 @@
-let namaGuru = ["Mamat", "Bunga", "Risky"]
-namaGuru.push ("Dea", "Afrizal")
-namaGuru.shift() // menghapus data awal
-namaGuru.pop() // menghapus data akhir
-alert (namaGuru)
+//for loop
 
-let namaSiswa = []
-namaSiswa[0] = "Madya"
-namaSiswa[1] = "Ratri"
-namaSiswa[2] = "Prasetyo"
-alert (namaSiswa)
+for (let i = 1; i <= 10; i++){
+    console.log(i)
+}
+// dibaca: i = 1, 1 <= 10 bernilai true jadi tulis 1, lalu 1 + 1 = 2, maka i = 2 lanjut deh loopingnya. Gitu terus sampe i = 11, 11 <= 10 bernilai false jadi looping berhenti
