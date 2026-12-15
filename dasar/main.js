@@ -1,6 +1,7 @@
-//for loop
-
-for (let i = 1; i <= 10; i++){
-    console.log(i)
+//for  loop array
+const namaGuru = ["Dea", "Fikri", "Retno", "Bunga"]
+for (let i = 0; i < namaGuru.length; i++){
+    console.log(namaGuru[i])
 }
-// dibaca: i = 1, 1 <= 10 bernilai true jadi tulis 1, lalu 1 + 1 = 2, maka i = 2 lanjut deh loopingnya. Gitu terus sampe i = 11, 11 <= 10 bernilai false jadi looping berhenti
+
+// karena panjang array namaGuru = 4, maka loopingnya dibaca: i = 0, 0 < 4 bernilai true maka tulis namaGuru[0], lalu 0 + 1 = 1, maka i = 1 jadi looping terus berlanjut sampai i = 4, karena 4 < 4 bernilai false maka looping berhenti
