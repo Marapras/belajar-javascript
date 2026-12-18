@@ -1,3 +1,5 @@
+const body = document.body
+
 const btn1 = document.getElementById('btn1')
 const btn2 = document.getElementsByClassName('btn2')
 const btn3 = document.querySelector('.btn3')
@@ -19,4 +21,19 @@ function gantiText(){
 
 function textOri(){
     btn1.textContent = defaultText
+}
+
+// Tugas
+
+const newText = document.createElement('p')
+    newText.textContent = ('Madya Prasetyo')
+
+function mouseOver(){
+    body.append (newText)
+
+    newText.style.color = 'black'
+}
+
+function mouseOut(){
+    newText.style.color = 'red'
 }
