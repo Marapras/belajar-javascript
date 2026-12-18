@@ -1,7 +1,4 @@
-console.log(document.title)
-
 document.title = "Madya Prasetyo"
+const body = document.body
 
-console.log(document.title)
-
-// document.title : digunakan untuk mengganti judul dari webnya
+body.append("Hello World")
