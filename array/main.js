@@ -1,33 +1,28 @@
 // Belajar Array
 
-// Cara membuat array & memanggilnya:
-// 1. 
+// Cara mengetahui ada/tidaknya data & posisinya :
+// 🥝🥥🍇🍈🍉🍋🍌🍎🍒🍓
 
-const arraySaya = ['😊', '😂', '🤣']
-console.log(arraySaya)
+const arrayBuah = ['🥝', '🥥', '🍇', '🍈', '🍉']
+console.log(arrayBuah)
 
-// 2.
+const semangka = arrayBuah.includes('🍉') // Apakah ada 🍉?
+const pisang = arrayBuah.includes('🍌') // Apakah ada 🍌?
 
-const arrayKamu = []
+console.log(semangka)
+console.log(pisang)
 
-arrayKamu[0] = '😺'
-arrayKamu[1] = '🙀'
-arrayKamu[2] = '😹'
+const posisiSemangka = arrayBuah.indexOf('🍉') // Posisi 🍉 ada di index ke berapa?
+const posisiPisang = arrayBuah.indexOf('🍌') // Posisi 🍌 ada di index ke berapa?
 
-console.log(arrayKamu)
+if (semangka) {
+    console.log(`Buah semangka itu ada dan terletak di index ke-${posisiSemangka}`)
+} else {
+    console.log('Buah semangka tidak ada')
+}
 
-// 3.
-// Kombinasi sama cara 1
-
-const arrayKita = new Array('🙈', '🙉')
-console.log(arrayKita[0])
-
-// Kombinasi sama cara 2
-
-const arrayKami = new Array()
-
-arrayKami[0] = '💀'
-arrayKami[3] = '☠️'
-arrayKami[2] = '👻' // inputnya gak harus urut
-
-console.log(arrayKami[1]) // kalo gak ada, nilainya undefined
+if (pisang) {
+    console.log(`Buah pisang itu ada dan terletak di index ke-${posisiPisang}`)
+} else {
+    console.log('Buah pisang tidak ada')
+}
