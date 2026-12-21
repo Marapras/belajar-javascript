@@ -1,28 +1,28 @@
 // Belajar Array
 
-// Cara mengetahui ada/tidaknya data & posisinya :
+// Cara mengetahui data sebelum dan sesudah dari data yang dipilih :
 // 🥝🥥🍇🍈🍉🍋🍌🍎🍒🍓
 
-const arrayBuah = ['🥝', '🥥', '🍇', '🍈', '🍉']
+const arrayBuah = ['🥝', '🥥', '🍇','🍉', '🍈']
 console.log(arrayBuah)
 
 const semangka = arrayBuah.includes('🍉') // Apakah ada 🍉?
-const pisang = arrayBuah.includes('🍌') // Apakah ada 🍌?
 
 console.log(semangka)
-console.log(pisang)
-
-const posisiSemangka = arrayBuah.indexOf('🍉') // Posisi 🍉 ada di index ke berapa?
-const posisiPisang = arrayBuah.indexOf('🍌') // Posisi 🍌 ada di index ke berapa?
 
 if (semangka) {
-    console.log(`Buah semangka itu ada dan terletak di index ke-${posisiSemangka}`)
-} else {
-    console.log('Buah semangka tidak ada')
-}
+    const posisiSemangka = arrayBuah.indexOf('🍉') // Posisi 🍉 ada di index ke berapa?
 
-if (pisang) {
-    console.log(`Buah pisang itu ada dan terletak di index ke-${posisiPisang}`)
+    const indexBefore = posisiSemangka - 1
+    const indexAfter = posisiSemangka + 1
+
+    const before = arrayBuah[indexBefore]
+    const after = arrayBuah[indexAfter]
+
+    console.log(`Buah sebelum 🍉 adalah ${before}`)
+    console.log(`Buah setelah 🍉 adalah ${after}`)
+
+    console.log(`Buah 🍉 itu ada dan terletak di index ke-${posisiSemangka}`)
 } else {
-    console.log('Buah pisang tidak ada')
+    console.log('Buah 🍉 tidak ada')
 }
