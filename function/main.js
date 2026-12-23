@@ -1,21 +1,37 @@
 // Belajar Function
-// return -> console.log (kebutuhan belajar)
 
-// Cara Membuat Function:
+// Tugas:
 
-// 1. standar function
-function sum1 (x, y){
-    console.log(x + y)
+// 1.
+const luasLingkaran = (r) => {
+    return 3.14 * r * r
 }
 
-// 2. keyword new function
-const sum2 = new Function('x', 'y', 'console.log(x + y)')
-
-// 3. arrow function
-const sum3 = (x, y) => {
-    console.log(x + y)
+const luasSegitiga = (a, t) => {
+    return 0.5 * a * t
 }
 
-sum1(1,1)
-sum2(2,2)
-sum3(3,3)
+const luasPersegiPanjang = (p, l) => {
+    return p * l
+}
+
+const luasJajargenjang = (a, t) => {
+    return a * t
+}
+
+console.log(luasLingkaran(10))
+console.log(luasSegitiga(5,10))
+console.log(luasPersegiPanjang(3,5))
+console.log(luasPersegiPanjang(4,2))
+
+
+// 2.
+const namaKaryawan = prompt('Nama Karyawan :')
+const gajiPerHari = Number(prompt('Gaji Per-hari :'))
+const jumlahHariMasuk = Number(prompt('Jumlah Hari Masuk :'))
+
+const gajiPerBulan = (gajiPerHari, jumlahHariMasuk) => {
+    return gajiPerHari * jumlahHariMasuk
+}
+
+alert(`Gaji ${namaKaryawan} per-bulan adalah Rp. ${gajiPerBulan(gajiPerHari,jumlahHariMasuk)}`)
