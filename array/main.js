@@ -1,25 +1,48 @@
 // Belajar Array
 
-// Cara copy array:
+// .map .sort .filter:
 
-// 🥝🥥🍇🍈🍉🍋🍌🍎🍒🍓
+const datas = [
+    {
+        name : 'Madya Prasetyo',
+        stack : 'javascript',
+        age : '21'
+    },
+    {
+        name : 'Budi Hendrawan',
+        stack : 'php',
+        age : '18'
+    },
+    {
+        name : 'Ujang Surijang',
+        stack : 'python',
+        age : '25'
+    },
+    {
+        name : 'Andini Putri',
+        stack : 'c++',
+        age : '30'
+    }
+]
 
-const arrayBuah = ['🥝', '🥥', '🍇','🍉', '🍈']
+// nampilin namanya doang. kalo sama stacknya, tambahin values.stack. kalo mau nampilin semua, values aja gak usah pake name
 
-const newArrayBuah1 = [...arrayBuah] // Cara 1
-const newArrayBuah2 = arrayBuah.slice() // Cara 2
-const newArrayBuah3 = Array.from(arrayBuah) // Cara 3
-const newArrayBuah4 = JSON.parse(JSON.stringify(arrayBuah)) // Cara 3
+datas.map((values,index) => {
+    console.log(values.name)
+})
 
-newArrayBuah1[0] = '❌'
-newArrayBuah2[0] = '❌'
-newArrayBuah3[0] = '❌'
-newArrayBuah4[0] = '❌'
+console.log('')
 
-console.log(arrayBuah)
+// sorting by umur
 
-console.log(newArrayBuah1)
-console.log(newArrayBuah2)
-console.log(newArrayBuah3)
-console.log(newArrayBuah4)
- 
+datas
+    .sort((a, b) => a.age - b.age)
+    .map((values) => console.log(values.name, values.age))
+
+console.log('')
+
+// filter by umur
+
+datas
+    .filter((x) => x.age >= 21)
+    .map((values) => console.log(values))
