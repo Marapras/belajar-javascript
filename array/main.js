@@ -1,36 +1,25 @@
 // Belajar Array
 
-// Cara mengetahui data awal dan akhir dari array:
+// Cara copy array:
+
 // 🥝🥥🍇🍈🍉🍋🍌🍎🍒🍓
 
 const arrayBuah = ['🥝', '🥥', '🍇','🍉', '🍈']
+
+const newArrayBuah1 = [...arrayBuah] // Cara 1
+const newArrayBuah2 = arrayBuah.slice() // Cara 2
+const newArrayBuah3 = Array.from(arrayBuah) // Cara 3
+const newArrayBuah4 = JSON.parse(JSON.stringify(arrayBuah)) // Cara 3
+
+newArrayBuah1[0] = '❌'
+newArrayBuah2[0] = '❌'
+newArrayBuah3[0] = '❌'
+newArrayBuah4[0] = '❌'
+
 console.log(arrayBuah)
 
-const semangka = arrayBuah.includes('🍉')
-
-console.log(semangka)
-
-if (semangka) {
-    const posisiSemangka = arrayBuah.indexOf('🍉')
-
-    const indexBefore = posisiSemangka - 1
-    const indexAfter = posisiSemangka + 1
-
-    const before = arrayBuah[indexBefore]
-    const after = arrayBuah[indexAfter]
-
-    console.log(`Buah sebelum 🍉 adalah ${before}`)
-    console.log(`Buah setelah 🍉 adalah ${after}`)
-
-    const buahAwal = arrayBuah.shift() // sama aja kayak arrayBuah[0]
-    const buahAkhir = arrayBuah.pop() // sama aja kayak arrayBuah[arrayBuah.length - 1]
-
-    console.log(`Buah Awal adalah ${buahAwal}`)
-    console.log(`Buah Akhir adalah ${buahAkhir}`)
-
-    console.log(`Buah 🍉 itu ada dan terletak di index ke-${posisiSemangka}`)
-    
-} else {
-
-    console.log('Buah 🍉 tidak ada')
-}
+console.log(newArrayBuah1)
+console.log(newArrayBuah2)
+console.log(newArrayBuah3)
+console.log(newArrayBuah4)
+ 
