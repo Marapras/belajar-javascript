@@ -1,28 +1,21 @@
-// Menangkap Element
+// Perbedaan querySelector dengan querySelectorAll
 
-// getElementById()
-const judul = document.getElementById("judul");
-console.log(judul);
+const satu = document.querySelector(".items");
+console.log(satu); // cuma yang PERTAMA
+console.log(satu.textContent); // "Satu"
 
-// getElementsByClassName()
-const subjudul = document.getElementsByClassName("subjudul");
-console.log(subjudul[0]);
+const semua = document.querySelectorAll(".items");
+console.log(semua);        // NodeList(3) [li, li, li]
+console.log(semua.length); // 3
+console.log(semua[0]);     // <li class="item">Satu</li>
+console.log(semua[2]);     // <li class="item">Tiga</li>
 
-// getElementsByTagName()
-const semuaP = document.getElementsByTagName("p");
-console.log(semuaP);
+semua.forEach(el => console.log(el.textContent));
+// Satu
+// Dua
+// Tiga
 
 
-// querySelector() <--- RECOMENDED
-const judul2 = document.querySelector("#judul2");
-console.log(judul2);
-
-const subjudul2 = document.querySelector(".subjudul2");
-console.log(subjudul2);
-
-const pAktif = document.querySelector("div.paragraph > p.aktif");
-console.log(pAktif);
-
-// querySelectorAll() <--- RECOMENDED
-const paragraph = document.querySelectorAll("div.paragraph > p");
-console.log(paragraph)
+// Kesimpulan : 
+// querySelector → "kasih gw satu elemen pertama yang cocok" → return Element atau null
+// querySelectorAll → "kasih gw semua elemen yang cocok" → return NodeList (bisa di-forEach, punya .length)
