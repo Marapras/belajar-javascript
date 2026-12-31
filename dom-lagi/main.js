@@ -1,11 +1,20 @@
-//  Memanipulasi Konten Elemen
+//  Memanipulasi Atribut
 
-const judul = document.querySelector("#judul");
+const link = document.querySelector("a");
 
-// 1. textContent
-judul.textContent = "Masih Belajar Javascript"; 
+// 1. getAttribute = untuk membaca atribut (mengembalikan nilai atribut, kalo gak ada : null)
+console.log(link.getAttribute("href"));
+console.log(link.getAttribute("target"));
 
-// 2. innerHTML
-judul.innerHTML = "<em>Masih</em> <mark>Javascript</mark>";
+// 2. setAttribute = untuk mengubah/menambahkan attribut
+link.setAttribute("href", "https://google.com");
+link.setAttribute("target", "_blank");
+link.setAttribute("rel", "noopener");
 
-// textContent hanya bisa mengubah teks murni, sedangkan innerHTML bisa mengubah HTML di dalam elemen yang dipilih
+// 3. removeAttribute = untuk menghapus atribut
+link.removeAttribute("target");
+link.removeAttribute("rel");
+
+// 4. hasAttribute = untuk mengecek ada/tidaknya atribut (true/false    )
+console.log(link.hasAttribute("href"))
+console.log(link.hasAttribute("target"))
