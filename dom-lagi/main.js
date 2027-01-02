@@ -1,15 +1,7 @@
-//  Memanipulasi Style CSS
+//  Memanipulasi Event
 
-// 1. in line CSS
-const judul = document.querySelector("#judul");
+const tombol = document.querySelector("#toggleTema");
 
-judul.style.color = "red";
-judul.style.backgroundColor = "#f0f0f0";
-judul.style.fontSize = "24px";
-
-// 2.classList CSS
-const tombol = document.getElementById("toggleTema");
-
-tombol.addEventListener("click", function () {
-  document.body.classList.toggle("gelap");
-});
+tombol.addEventListener("click", function() {
+    console.log("tombol diklik")    
+})
