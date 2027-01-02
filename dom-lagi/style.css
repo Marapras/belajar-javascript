@@ -1,0 +1,15 @@
+:root {
+  --bg: white;
+  --teks: black;
+}
+
+body {
+  background: var(--bg);
+  color: var(--teks);
+  transition: background 0.3s, color 0.3s;
+}
+
+body.gelap {
+  --bg: #1a1a1a;
+  --teks: #f0f0f0;
+}
